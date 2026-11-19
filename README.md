@@ -1,4 +1,4 @@
-# customer-churn-prediction# Customer Churn Prediction
+# Customer Churn Prediction
 
 Прогнозирование оттока клиентов с использованием машинного обучения.
 
@@ -20,4 +20,4 @@
 - Streamlit
 
 ## Автор
-[Прокопьев Дима]
+[Твоё имя]
